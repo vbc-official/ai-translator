@@ -16,6 +16,8 @@ metadata:
 
 # AI Translator
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Skill dịch thuật chuyên nghiệp dành cho biên dịch viên, đội ngũ sản phẩm và doanh nghiệp cần bản dịch chính xác về mặt thuật ngữ, tự nhiên về ngữ điệu và nguyên vẹn về định dạng kỹ thuật (Markdown, bảng biểu, code, biến hệ thống).
 
 ## Khi nào kích hoạt (When to Use)
