@@ -1,4 +1,4 @@
-# Templates & Worked Example — AI Translator
+# Templates & Worked Example - AI Translator
 
 ## Template 1: Khung bàn giao bản dịch giữ nguyên bố cục (Copy-Ready)
 
@@ -41,7 +41,7 @@
 
 ### 1. Thiết lập dịch thuật
 - **Cặp ngôn ngữ:** Tiếng Anh → Tiếng Việt
-- **Lĩnh vực & Văn phong:** Tài liệu Kỹ thuật (Technical Docs) — ngắn gọn, chính xác, giữ nguyên thuật ngữ kỹ thuật phổ biến (`endpoint`, `webhook`, `200 OK`) và khóa biến `{{max_retries}}`, `{{webhook_id}}`.
+- **Lĩnh vực & Văn phong:** Tài liệu Kỹ thuật (Technical Docs) - ngắn gọn, chính xác, giữ nguyên thuật ngữ kỹ thuật phổ biến (`endpoint`, `webhook`, `200 OK`) và khóa biến `{{max_retries}}`, `{{webhook_id}}`.
 
 ### 2. Bản dịch hoàn chỉnh (Giữ nguyên bố cục gốc)
 

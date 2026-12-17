@@ -37,7 +37,7 @@ Nếu người dùng chỉ dán văn bản cần dịch mà không nói thêm, �
 | Văn bản nguồn | Có | Nhận diện tự động ngôn ngữ nguồn |
 | Ngôn ngữ đích | Không | Nếu nguồn là tiếng Anh → dịch sang tiếng Việt; nếu nguồn là tiếng Việt → dịch sang tiếng Anh |
 | Lĩnh vực & Văn phong (Register) | Không | Tự nhận diện theo ngữ cảnh (Pháp lý / Kỹ thuật / Marketing / Học thuật / Giao tiếp chuẩn) |
-| Bảng thuật ngữ (Glossary) | Không | Tự trích xuất 5–10 thuật ngữ lõi từ văn bản và khóa nhất quán trong toàn bài |
+| Bảng thuật ngữ (Glossary) | Không | Tự trích xuất 5-10 thuật ngữ lõi từ văn bản và khóa nhất quán trong toàn bài |
 | Chế độ xuất (Output Mode) | Không | Bản dịch sạch giữ nguyên bố cục gốc + Bảng Glossary & Ghi chú QA ngắn ở cuối |
 
 ## Quy trình thực hiện chuẩn (Step-by-Step Workflow)
@@ -52,7 +52,7 @@ Thực hiện nghiêm ngặt 5 bước sau:
    - **Marketing:** Thoát ý, ưu tiên nhịp điệu, cảm xúc và tính thuyết phục bản địa (transcreation) thay vì dịch từng chữ (word-by-word).
    - **Học thuật:** Khách quan, trang trọng, ưu tiên cấu trúc câu rõ ràng và chuẩn trích dẫn.
 3. **Trích xuất & Khóa bảng thuật ngữ (Glossary Lock)**
-   - Nếu người dùng cung cấp glossary, tuân thủ 100%. Nếu chưa có, lập bảng thuật ngữ mini (Nguồn → Đích) cho các khái niệm lặp lại từ 2 lần trở lên để đảm bảo không dịch 1 từ thành 2–3 nghĩa khác nhau.
+   - Nếu người dùng cung cấp glossary, tuân thủ 100%. Nếu chưa có, lập bảng thuật ngữ mini (Nguồn → Đích) cho các khái niệm lặp lại từ 2 lần trở lên để đảm bảo không dịch 1 từ thành 2-3 nghĩa khác nhau.
 4. **Dịch thuật & Bảo toàn bố cục (Layout-Preserving Translation)**
    - Dịch từng đoạn/hàng bảng, giữ đúng cấp heading (`#`, `##`), ký hiệu bullet, in đậm/nghiêng, và thứ tự cột của bảng gốc.
 5. **Kiểm tra chéo & Dịch ngược (Bilingual QA & Back-Translation)**
@@ -71,13 +71,13 @@ Thực hiện nghiêm ngặt 5 bước sau:
 
 Trình bày rõ ràng theo 3 phần:
 
-1. **Phần 1 — Tóm tắt thiết lập dịch thuật**
+1. **Phần 1 - Tóm tắt thiết lập dịch thuật**
    - Ngôn ngữ: `[Nguồn -> Đích]`, Lĩnh vực/Văn phong áp dụng, và trạng thái bảo toàn định dạng.
-2. **Phần 2 — Bản dịch hoàn chỉnh (Giữ nguyên bố cục gốc)**
+2. **Phần 2 - Bản dịch hoàn chỉnh (Giữ nguyên bố cục gốc)**
    - Toàn văn bản dịch giữ nguyên Markdown, bảng biểu, placeholder và cấu trúc đoạn gốc. (Hoặc bảng song ngữ nếu người dùng yêu cầu QA).
-3. **Phần 3 — Bảng Glossary & Kiểm tra dịch ngược (QA Notes)**
-   - Bảng thuật ngữ đã khóa (3–8 mục chính).
-   - Ghi chú kiểm tra dịch ngược cho 1–2 câu quan trọng nhất (nếu thuộc nhóm pháp lý/kỹ thuật/cam kết) và xác nhận toàn bộ placeholder còn nguyên vẹn.
+3. **Phần 3 - Bảng Glossary & Kiểm tra dịch ngược (QA Notes)**
+   - Bảng thuật ngữ đã khóa (3-8 mục chính).
+   - Ghi chú kiểm tra dịch ngược cho 1-2 câu quan trọng nhất (nếu thuộc nhóm pháp lý/kỹ thuật/cam kết) và xác nhận toàn bộ placeholder còn nguyên vẹn.
    - Đánh dấu rõ các đoạn có nhiều cách hiểu (ambiguity) để biên tập viên người Việt duyệt lại lần cuối nếu cần.
 
 ### Bảng phân biệt văn phong (Register Guide)

@@ -1,6 +1,6 @@
-# AI Translator (`AI-11`)
+# AI Translator
 
-> **Dịch tài liệu và giữ bố cục gốc.** — Dành cho **Biên dịch viên** | Phân nhóm: **Tiềm năng** | Danh mục: `Popular, Writing, Documents`
+> **Dịch tài liệu và giữ bố cục gốc.** - Dành cho **Biên dịch viên** | Phân nhóm: **Tiềm năng** | Danh mục: `Popular, Writing, Documents`
 
 Dịch tài liệu và giữ bố cục gốc.
 
@@ -15,16 +15,12 @@ Dịch tài liệu và giữ bố cục gốc.
 
 ## Quy trình thực hiện (Workflow)
 
-1. **Quét cấu trúc & Khóa phần tử bất biến (Structure & Placeholder Lock)**
-2. **Hiệu chỉnh văn phong theo lĩnh vực (Register & Tone Calibration)**
-3. **Trích xuất & Khóa bảng thuật ngữ (Glossary Lock)**
-4. **Dịch thuật & Bảo toàn bố cục (Layout-Preserving Translation)**
-5. **Kiểm tra chéo & Dịch ngược (Bilingual QA & Back-Translation)**
+1. Quy tắc xử lý các phần tử đặc biệt (Formatting & Edge Cases)
 
 ## Tài liệu bên trong
 
-- [skills/ai-translator/SKILL.md](./skills/ai-translator/SKILL.md) — Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-translator/references/templates.md](./skills/ai-translator/references/templates.md) — Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-translator/SKILL.md](./skills/ai-translator/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
+- [skills/ai-translator/references/templates.md](./skills/ai-translator/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
 
 ---
 
@@ -46,5 +42,5 @@ Chép thư mục `skills/ai-translator/` vào thư mục skills tương ứng (`
 
 ## Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** — Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
 Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).
