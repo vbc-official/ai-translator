@@ -1,0 +1,18 @@
+{
+  "name": "ai-translator",
+  "displayName": "AI Translator (AI-11) — Dịch tài liệu và giữ bố cục gốc",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-translator",
+  "homepage": "https://github.com/vbc-official/ai-translator",
+  "description": "Dịch tài liệu và giữ bố cục gốc. Dành cho Biên dịch viên.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Dịch tài liệu chuyên ngành (Pháp lý/Hợp đồng, Kỹ thuật/API Docs, Marketing/Landing Page, Học thuật/Nghiên cứu) giữa tiếng Việt, tiếng Anh hoặc các ngôn ngữ khác",
+    "Dịch các tệp có cấu trúc phức tạp (Markdown, bảng biểu, danh sách lồng nhau, chuỗi giao diện i18n có placeholder {{var}}, %s, <tag>) mà bắt buộc phải giữ nguyên bố cục gốc",
+    "Áp dụng Glossary cố định (bảng thuật ngữ riêng của công ty/dự án) để đảm bảo nhất quán 100% xuyên suốt tài liệu dài"
+  ]
+}
