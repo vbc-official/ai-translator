@@ -1,17 +1,7 @@
 ---
 name: ai-translator
-description: Dịch thuật tài liệu đa lĩnh vực với khóa thuật ngữ (glossary lock), hiệu chỉnh văn phong (pháp lý, kỹ thuật, marketing, học thuật), bảo toàn bố cục Markdown/bảng/placeholder và kiểm tra dịch ngược.
-metadata:
-  code: AI-11
-  title: "AI Translator"
-  group: "Tiềm năng"
-  priority: null
-  target_users: "Biên dịch viên"
-  menu_categories:
-    - "Popular"
-    - "Writing"
-    - "Documents"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Translator: Dịch thuật tài liệu đa lĩnh vực với khóa thuật ngữ (glossary lock), hiệu chỉnh văn phong (pháp lý, kỹ thuật, marketing, học thuật), bảo toàn bố cục Markdown/bảng/placeholder và kiểm tra dịch ngược.
 ---
 
 # AI Translator

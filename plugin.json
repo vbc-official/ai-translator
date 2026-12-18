@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-translator",
-  "homepage": "https://github.com/vbc-official/ai-translator",
+  "homepage": "https://github.com/vbc-official",
   "description": "Translate documents while preserving original layout. Dịch tài liệu và giữ bố cục gốc. Target: Translators / Biên dịch viên.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
