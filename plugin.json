@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-translator",
   "homepage": "https://github.com/vbc-official",
-  "description": "Translate documents while preserving original layout. Dịch tài liệu và giữ bố cục gốc. Target: Translators / Biên dịch viên.",
+  "description": "Translate documents while preserving original layout | Dịch tài liệu và giữ bố cục gốc",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Dịch tài liệu chuyên ngành (Pháp lý/Hợp đồng, Kỹ thuật/API Docs, Marketing/Landing Page, Học thuật/Nghiên cứu) giữa tiếng Việt, tiếng Anh hoặc các ngôn ngữ khác",

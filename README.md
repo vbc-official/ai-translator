@@ -51,6 +51,14 @@ Copy `skills/ai-translator/` into `~/.gemini/config/skills/`, `~/.claude/skills/
 - *"Dịch các tệp có cấu trúc phức tạp (Markdown, bảng biểu, danh sách lồng nhau, chuỗi giao diện i18n có placeholder {{var}}, %s, <tag>) mà bắt buộc phải giữ nguyên bố cục gốc"*
 - *"Áp dụng Glossary cố định (bảng thuật ngữ riêng của công ty/dự án) để đảm bảo nhất quán 100% xuyên suốt tài liệu dài"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Translate documents while preserving original layout
+- **Target Audience:** Translators
+- **Operating Manual:** See [skills/ai-translator/SKILL.md](./skills/ai-translator/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-translator to translate documents while preserving original layout."*
+
 ---
 
 ## License / Giấy phép

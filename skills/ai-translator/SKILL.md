@@ -1,7 +1,7 @@
 ---
 name: ai-translator
 description: >-
-  Use when applying AI Translator: Dịch thuật tài liệu đa lĩnh vực với khóa thuật ngữ (glossary lock), hiệu chỉnh văn phong (pháp lý, kỹ thuật, marketing, học thuật), bảo toàn bố cục Markdown/bảng/placeholder và kiểm tra dịch ngược.
+  Use when you need to translate documents while preserving original layout | Kích hoạt khi cần dịch tài liệu và giữ bố cục gốc.
 ---
 
 # AI Translator
